@@ -24,6 +24,7 @@ Some of these projects are actively developed, some are relative static, while o
 * [FLENS](http://apfel.mathematik.uni-ulm.de/~lehn/FLENS/index.html)
 * [Seldon](http://seldon.sourceforge.net/)
 * [taco](https://github.com/tensor-compiler/taco)
+* [ALGLIB](http://www.alglib.net/) (also supports C# and Delphi)
 
 ## Other Universes
 
