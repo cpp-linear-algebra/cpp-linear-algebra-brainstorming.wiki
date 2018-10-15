@@ -11,6 +11,7 @@ If you don't have write access to the GitHub repository, please email Bryce Adel
   - Data analytics on multidimensional data.
   - Sparse Linear Algebra?
 - **Q: What are the design requirements and principles?**
+  - Separation of concerns; _e.g._, multidimensional array storage class does not embed linear algebra mathematics operators 
   - Builds on top of the `mdspan` feature and interoperates with the 2D Graphics proposal.
   - Clear path for implementing operations with a high performance BLAS library.
   - Supports both compile-time and run-time meta-data (extents, striding, padding, etc).
