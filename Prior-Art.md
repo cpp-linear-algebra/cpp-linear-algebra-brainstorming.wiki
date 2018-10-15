@@ -10,6 +10,7 @@ Some of these projects are actively developed, some are relative static, while o
 * [Armadillo](http://arma.sourceforge.net/)
 * [Boost.uBLAS](https://www.boost.org/doc/libs/1_68_0/libs/numeric/ublas/doc/index.html)
 * [Boost.MultiArray](https://www.boost.org/doc/libs/1_68_0/libs/multi_array/doc/index.html)
+* [Blaze](https://bitbucket.org/blaze-lib/blaze)
 * [Elemental](http://libelemental.org/)
 * [TBLIS](https://github.com/devinamatthews/tblis/wiki)
 * [Cyclops Tensor Framework (CTF)](http://solomon2.web.engr.illinois.edu/ctf/)
