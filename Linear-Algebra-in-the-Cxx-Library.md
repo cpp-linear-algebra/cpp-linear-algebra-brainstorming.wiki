@@ -2,13 +2,14 @@ Please feel free to dump initial ideas, links to useful resources, etc on either
 
 If you don't have write access to the GitHub repository, please email Bryce Adelstein Lelbach (<brycelelbach@gmail.com>) and he'll add you.
 
-Questions we should work on answering:
+# Questions we should work on answering:
 
 - **Q: What are we trying to accomplish in this space? What are the intended use cases?**
   - Graphics.
   - Scientific Computing and numerical simulation.
   - Neural network training and inference.
   - Data analytics on multidimensional data.
+  - Sparse Linear Algebra?
 - **Q: What are the design requirements and principles?**
   - Builds on top of the `mdspan` feature and interoperates with the 2D Graphics proposal.
   - Clear path for implementing operations with a high performance BLAS library.
@@ -27,3 +28,26 @@ Questions we should work on answering:
   - Fails to match Numpy, Matlab Fortran 90 in terms of ease of use for common operations
   - Is prohibitively difficult to learn for users with basic knowledge of linear algebra
   - Introduces run-time overhead over using graphics oriented geometry libraries (e.g. GLM)
+
+# Existing C++ Linear Algebra Projects
+
+If you know of a project which does things like the above mentioned features list it here with a synopsis of how it addresses aspects of what we want to address.
+
+## Kokkos-Kernels
+
+https://github.com/kokkos/kokkos-kernels
+
+Provides BLAS, Sparse and Graph kernels on node using Kokkos. 
+- C++ based interface using `Kokkos::View` (i.e. the class `mdspan` is mostly based off). 
+  - ```c++ 
+    template<class AViewType,
+         class XViewType,
+         class YViewType>
+    void gemv (const char trans[],
+      typename AViewType::const_value_type& alpha, const AViewType& A,
+      const XViewType& x, typename YViewType::const_value_type& beta, const YViewType& y);
+    ```
+  - Can accept any Scalar type combination (i.e. AViewType, XViewType, YViewType can have different Scalar types)
+  - Can accept any layouts (e.g. XViewType can be a non-contigues subarray for example a row in a column major matrix) 
+
+
