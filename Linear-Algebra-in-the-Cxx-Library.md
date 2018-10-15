@@ -25,6 +25,7 @@ If you don't have write access to the GitHub repository, please email Bryce Adel
   - Does not get into the way (or is compatible) with MPI.
   - Allows custom allocators?
   - Off main memory containers?
+  - Support fixed size containers.
 - **Q: What capabilities must be included in a minimum viable product (e.g. version 1)?**
   - Abstractions for element iteration (e.g. multi-dimensional for loop).
   - Efficient (in both human and computer time) expression of array slicing and subarray extraction.
