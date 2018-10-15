@@ -23,6 +23,7 @@ Some of these projects are actively developed, some are relative static, while o
 * [GLAS: Generic Linear Algebra Software ](http://glas.sourceforge.net/)
 * [FLENS](http://apfel.mathematik.uni-ulm.de/~lehn/FLENS/index.html)
 * [Seldon](http://seldon.sourceforge.net/)
+* [taco](https://github.com/tensor-compiler/taco)
 
 ## Other Universes
 
