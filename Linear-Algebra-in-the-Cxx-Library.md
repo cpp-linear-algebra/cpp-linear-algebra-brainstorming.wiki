@@ -21,6 +21,10 @@ If you don't have write access to the GitHub repository, please email Bryce Adel
   - Supports mixed precision and mixed type operations.
   - Supports non-fundamental numeric types (e.g. integer, fixed-point, units, chrono::duration etc.)
   - Supports arbitrary dimensions, i.e. is not limited to 2D or 3D arrays.  Dimensionality support should be at least as good as Fortran 77.
+  - Is compatible with C or Fortran linear algebra libraries.
+  - Does not get into the way (or is compatible) with MPI.
+  - Allows custom allocators?
+  - Off main memory containers?
 - **Q: What capabilities must be included in a minimum viable product (e.g. version 1)?**
   - Abstractions for element iteration (e.g. multi-dimensional for loop).
   - Efficient (in both human and computer time) expression of array slicing and subarray extraction.
