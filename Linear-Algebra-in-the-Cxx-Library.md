@@ -10,6 +10,7 @@ If you don't have write access to the GitHub repository, please email Bryce Adel
   - Neural network training and inference.
   - Data analytics on multidimensional data.
   - Sparse Linear Algebra?
+  - Embedded systems. 
 - **Q: What are the design requirements and principles?**
   - Separation of concerns; _e.g._, multidimensional array storage class does not embed linear algebra mathematics operators 
   - Builds on top of the `mdspan` feature and interoperates with the 2D Graphics proposal.
@@ -29,6 +30,7 @@ If you don't have write access to the GitHub repository, please email Bryce Adel
   - Fails to match Numpy, Matlab Fortran 90 in terms of ease of use for common operations
   - Is prohibitively difficult to learn for users with basic knowledge of linear algebra
   - Introduces run-time overhead over using graphics oriented geometry libraries (e.g. GLM)
+  - Inarticulate, complex or very domain specific interface.
 
 
 
