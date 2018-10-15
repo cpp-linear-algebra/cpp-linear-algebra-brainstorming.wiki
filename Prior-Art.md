@@ -24,18 +24,10 @@ Some of these projects are actively developed, some are relative static, while o
 * [FLENS](http://apfel.mathematik.uni-ulm.de/~lehn/FLENS/index.html)
 * [Seldon](http://seldon.sourceforge.net/)
 * [taco](https://github.com/tensor-compiler/taco)
-* [rarray](https://github.com/vanzonr/rarray)
-* [ArrayFire](https://github.com/arrayfire/arrayfire)
-
 
 ## Other Universes
 
 * [Numpy](http://www.numpy.org/) (Python)
-* [TensorFlow](https://github.com/tensorflow/tensorflow) (C and Python)
-* [PyThorch](https://github.com/pytorch/pytorch) (Python)
-* [Numba](https://github.com/numba/numba) (Python)
-* [MXNet](https://github.com/apache/incubator-mxnet) (Python)
-* [Bohrium](https://github.com/bh107/bohrium) (Python)
 * [PETSc](https://www.mcs.anl.gov/petsc/) (C89-based, with Matlab, Fortran, and other language bindings)
 * [BLIS](https://github.com/flame/blis) (C-based)
 * [libflame](https://github.com/flame/libflame) (C-based)
@@ -74,3 +66,5 @@ Provides BLAS, Sparse and Graph kernels on node using Kokkos. As far as I know t
     ```c++
      gemv(team_handle, 'N', alpha, A, x, beta, y);
     ```
+## [Blitz++](https://github.com/blitzpp/blitz/wiki)
+Blitz++ was the first C++ library to use expression templates and set the ground for other libraries like uBLAS. Expression templates are a mechanism to construct the algebraic expression syntax tree during compilation. The syntax tree is available to the library implementation for performing certain optimizations. The optmizations have been shown to provide performance equal or better to Fortran array operations. [(Link)](http://www.drdobbs.com/cpp/scientific-computing-c-versus-fortran/184410315) 
