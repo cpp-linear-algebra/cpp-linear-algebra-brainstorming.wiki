@@ -1,4 +1,4 @@
-# First Principals for Multidimensional Array Data
+# First Principles for Multidimensional Array Data
 
 ### Codomain
 
