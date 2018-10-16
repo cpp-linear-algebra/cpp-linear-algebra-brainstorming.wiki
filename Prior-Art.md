@@ -25,6 +25,9 @@ Some of these projects are actively developed, some are relative static, while o
 * [Seldon](http://seldon.sourceforge.net/)
 * [taco](https://github.com/tensor-compiler/taco)
 * [ALGLIB](http://www.alglib.net/) (also supports C# and Delphi)
+* [OpenGL Mathematics (GLM)](https://glm.g-truc.net/)
+* [Boost QVM: Quaternions, Vectors, Matrices](http://boostorg.github.io/qvm/)
+* [linalg](https://github.com/sgorsten/linalg)
 
 ## Other Universes
 
