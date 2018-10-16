@@ -28,6 +28,8 @@ Some of these projects are actively developed, some are relative static, while o
 * [OpenGL Mathematics (GLM)](https://glm.g-truc.net/)
 * [Boost QVM: Quaternions, Vectors, Matrices](http://boostorg.github.io/qvm/)
 * [linalg](https://github.com/sgorsten/linalg)
+* [rarray](https://github.com/vanzonr/rarray)
+* [ArrayFire](https://github.com/arrayfire/arrayfire)
 
 ## Other Universes
 
@@ -42,6 +44,9 @@ Some of these projects are actively developed, some are relative static, while o
 * [MIR-GLAS](https://github.com/libmir/mir-glas) ([D](http://docs.glas.dlang.io/))
 * [Matlab](https://www.mathworks.com/products/matlab.html)
 * [Fortran 95+](http://fortranwiki.org/fortran/show/reshape) (sorry, I couldn't find a better website)
+* [TensorFlow](https://github.com/tensorflow/tensorflow) (C and Python)
+* [PyTorch](https://github.com/pytorch/pytorch) (Python)
+* [Numba](https://github.com/numba/numba) (Python)
 
 If you believe Wikipedia, see [this](https://en.wikipedia.org/wiki/Comparison_of_linear_algebra_libraries).
 
