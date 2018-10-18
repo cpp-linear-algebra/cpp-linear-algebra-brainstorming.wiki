@@ -31,6 +31,7 @@ Some of these projects are actively developed, some are relative static, while o
 * [rarray](https://github.com/vanzonr/rarray)
 * [ArrayFire](https://github.com/arrayfire/arrayfire)
 * [xtensor](https://github.com/QuantStack/xtensor)
+* [PyTorch C++ API](https://pytorch.org/cppdocs/)
 
 ## Other Universes
 
