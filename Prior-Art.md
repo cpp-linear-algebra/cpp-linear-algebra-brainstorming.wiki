@@ -32,6 +32,7 @@ Some of these projects are actively developed, some are relative static, while o
 * [ArrayFire](https://github.com/arrayfire/arrayfire)
 * [xtensor](https://github.com/QuantStack/xtensor)
 * [PyTorch C++ API](https://pytorch.org/cppdocs/)
+* [iTensor](http://itensor.org/)
 
 ## Other Universes
 
