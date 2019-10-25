@@ -33,6 +33,8 @@ Some of these projects are actively developed, some are relative static, while o
 * [xtensor](https://github.com/QuantStack/xtensor)
 * [PyTorch C++ API](https://pytorch.org/cppdocs/)
 * [iTensor](http://itensor.org/)
+* [ChainerX](https://github.com/chainer/chainer/tree/master/chainerx_cc)
+
 
 ## Other Universes
 
